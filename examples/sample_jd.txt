@@ -1,0 +1,21 @@
+Job Title: Senior Python Developer
+
+Responsibilities:
+- Design and implement scalable backend services using Python and Django/FastAPI.
+- Optimize application performance and ensure high availability.
+- Collaborate with frontend developers to integrate user-facing elements with server-side logic.
+- Write reusable, testable, and efficient code.
+- Implement security and data protection solutions.
+
+Requirements:
+- 5+ years of experience in Python development.
+- Strong understanding of web frameworks such as Django, Flask, or FastAPI.
+- Experience with RESTful APIs and microservices architecture.
+- Familiarity with containerization tools like Docker and Kubernetes.
+- Knowledge of cloud platforms (AWS, Azure, or GCP).
+- Excellent problem-solving and communication skills.
+
+Preferred Skills:
+- Experience with AI/ML libraries (PyTorch, TensorFlow).
+- Knowledge of GraphQL.
+- Contribution to open-source projects.

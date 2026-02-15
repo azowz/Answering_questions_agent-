@@ -1,0 +1,23 @@
+John Doe
+Email: john.doe@example.com
+Phone: (123) 456-7890
+Location: New York, NY
+
+Summary:
+Experienced Software Engineer with a background in developing web applications. Skilled in Python and Django. Passionate about clean code and testing.
+
+Experience:
+Software Developer | Tech Solutions Inc. | Jan 2020 - Present
+- Developed web applications using Python and Django.
+- Collaborated with the design team to improve user experience.
+- Fixed bugs and improved performance.
+
+Junior Developer | WebCorp | Jun 2018 - Dec 2019
+- Assisted in building websites using HTML, CSS, and JavaScript.
+- Wrote unit tests and documentation.
+
+Education:
+B.S. Computer Science | University of Technology | 2018
+
+Skills:
+Python, Django, HTML, CSS, JavaScript, SQL, Git

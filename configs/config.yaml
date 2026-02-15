@@ -1,0 +1,20 @@
+app_name: "Resume Optimization Agent"
+version: "1.0.0"
+
+llm:
+  model_name: "gpt-4-turbo"
+  temperature: 0.7
+  max_tokens: 2000
+
+optimization:
+  default_mode: "section" # options: "full", "section"
+  strictness: "high" # options: "low", "medium", "high"
+
+demo:
+  enabled: true
+  sample_resume_path: "examples/sample_resume.pdf"
+  sample_jd_path: "examples/sample_jd.txt"
+
+logging:
+  level: "INFO"
+  file_path: "app.log"

@@ -1,0 +1,29 @@
+graph TD
+    User([User]) -->|Upload Resume + JD| API[FastAPI Backend]
+    API -->|Start Graph| Parse[Resume Parser Node]
+    
+    subgraph "LangGraph Agent Workflow"
+        Parse -->|Extracted Text| AnalyzeJD[JD Analyzer Node]
+        AnalyzeJD -->|JD Requirements| AnalyzeGap[Gap Analysis Node]
+        AnalyzeGap -->|Missing Skills| Research{Need Research?}
+        
+        Research -- Yes --> Tool[Skills Retriever Tool]
+        Tool --> Research
+        Research -- No --> Rewrite[Rewrite Agent Node]
+        
+        Rewrite -->|Optimized Draft| Verify[Verification Agent Node]
+        
+        Verify --> Check{Is Safe?}
+        Check -- No (Feedback) --> Rewrite
+        Check -- Yes --> End[End]
+    end
+    
+    End -->|JSON + PDF| API
+    API -->|Download| User
+
+    style Parse fill:#e1f5fe,stroke:#01579b
+    style AnalyzeJD fill:#e1f5fe,stroke:#01579b
+    style AnalyzeGap fill:#e1f5fe,stroke:#01579b
+    style Rewrite fill:#fff9c4,stroke:#fbc02d
+    style Verify fill:#fbe9e7,stroke:#dbf6e6
+    style Tool fill:#e0f2f1,stroke:#00695c
